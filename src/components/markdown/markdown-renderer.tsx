@@ -13,9 +13,11 @@ import {
   remarkCallouts,
   type CalloutType,
 } from "@/lib/markdown/remark-callouts";
+import { remarkMermaid } from "@/lib/markdown/remark-mermaid";
 import { remarkQuiz } from "@/lib/markdown/remark-quiz";
 import { CalloutBlock } from "./callout-block";
 import { CodeBlock } from "./code-block";
+import { MermaidDiagram } from "./mermaid-diagram";
 import { QuizBlock } from "./quiz-block";
 
 interface MarkdownRendererProps {
@@ -42,6 +44,10 @@ interface CustomCalloutProps {
 interface CustomQuizProps {
   "data-quiz-json"?: string;
   "data-quiz-index"?: string;
+}
+
+interface CustomMermaidProps {
+  "data-mermaid-code"?: string;
 }
 
 export async function MarkdownRenderer({
@@ -103,12 +109,15 @@ export async function MarkdownRenderer({
         chapterPath={chapterPath}
       />
     ),
+    "mermaid-diagram": ({
+      "data-mermaid-code": code = "",
+    }: CustomMermaidProps) => <MermaidDiagram code={code} />,
   };
 
   return (
     <div className="prose prose-zinc dark:prose-invert prose-headings:scroll-mt-20 prose-headings:font-semibold prose-headings:tracking-tight prose-a:text-primary prose-a:no-underline hover:prose-a:underline prose-code:rounded prose-code:bg-muted prose-code:px-1.5 prose-code:py-0.5 prose-code:font-mono prose-code:text-[0.875em] prose-code:before:content-none prose-code:after:content-none max-w-none">
       <MarkdownAsync
-        remarkPlugins={[remarkGfm, remarkCallouts, remarkQuiz]}
+        remarkPlugins={[remarkGfm, remarkCallouts, remarkQuiz, remarkMermaid]}
         rehypePlugins={[
           rehypeSlug,
           [
