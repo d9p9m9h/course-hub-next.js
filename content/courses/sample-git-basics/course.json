@@ -1,0 +1,13 @@
+{
+  "title": "Git Basics",
+  "description": "Learn the everyday Git workflow by building a small project history.",
+  "level": "beginner",
+  "estimatedHours": 2,
+  "tags": ["git", "tools"],
+  "goal": "By the end you can create a repo, commit, branch, and push to GitHub.",
+  "project": "A notes repo with a clean commit history.",
+  "prerequisites": ["Comfortable using a terminal"],
+  "updatedAt": "2026-12-04",
+  "status": "published",
+  "language": "my"
+}
