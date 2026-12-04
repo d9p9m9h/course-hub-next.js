@@ -1,13 +1,22 @@
 import type { Blockquote, Paragraph, Root, Text } from "mdast";
 import { visit } from "unist-util-visit";
 
-export type CalloutType = "note" | "tip" | "warning" | "exercise" | "solution";
+export type CalloutType =
+  | "note"
+  | "tip"
+  | "warning"
+  | "exercise"
+  | "solution"
+  | "teaching"
+  | "question";
 
-const ALERT_PATTERN =
-  /^\[!(NOTE|TIP|WARNING|EXERCISE|SOLUTION)\](?:\s*\n|\s+)?/i;
+// Matches [!TYPE], optional collapse flag (- or +), and optional inline title up to newline.
+const ALERT_LINE_PATTERN =
+  /^\[!(NOTE|TIP|WARNING|EXERCISE|SOLUTION|TEACHING|QUESTION)\]([+-])?(?:[ \t]+([^\r\n]*))?(?:\r?\n)?/i;
 
-// Custom remark plugin supporting GitHub alerts (> [!NOTE], > [!TIP], > [!WARNING])
-// plus custom learning blocks (> [!EXERCISE], > [!SOLUTION]).
+// Custom remark plugin supporting GitHub alerts (> [!NOTE], > [!TIP], > [!WARNING]),
+// learning blocks (> [!EXERCISE], > [!SOLUTION]), and translated course callouts
+// (> [!teaching], > [!question]- ...), including nested blockquotes.
 export function remarkCallouts() {
   return (tree: Root) => {
     visit(tree, "blockquote", (node: Blockquote) => {
@@ -17,18 +26,18 @@ export function remarkCallouts() {
       const firstInline = firstChild.children[0];
       if (!firstInline || firstInline.type !== "text") return;
 
-      const match = firstInline.value.match(ALERT_PATTERN);
+      const match = firstInline.value.match(ALERT_LINE_PATTERN);
       if (!match) return;
 
       const calloutType = match[1].toLowerCase() as CalloutType;
+      const collapseFlag = match[2];
+      const customTitle = match[3]?.trim() ?? "";
       const remainingText = firstInline.value.slice(match[0].length);
 
       if (remainingText.length > 0) {
         (firstInline as Text).value = remainingText;
       } else {
         firstChild.children.shift();
-        // Also strip a leading soft break if the author wrote `> [!NOTE]\n> Text`
-        // and the parser placed a break node right after the marker.
         if (firstChild.children[0]?.type === "break") {
           firstChild.children.shift();
         }
@@ -37,7 +46,6 @@ export function remarkCallouts() {
         }
       }
 
-      // Remove empty trailing paragraph nodes if nothing remains
       if (
         node.children[0]?.type === "paragraph" &&
         (node.children[0] as Paragraph).children.length === 0
@@ -45,11 +53,17 @@ export function remarkCallouts() {
         node.children.shift();
       }
 
+      const isCollapsed =
+        collapseFlag === "-" ||
+        (calloutType === "solution" && collapseFlag !== "+");
+
       node.data = {
         ...node.data,
         hName: "callout-block",
         hProperties: {
           "data-callout-type": calloutType,
+          ...(customTitle ? { "data-callout-title": customTitle } : {}),
+          ...(isCollapsed ? { "data-callout-collapsed": "true" } : {}),
         },
       };
     });

@@ -1,0 +1,16 @@
+{
+  "title": "Next.js App Router (မြန်မာဘာသာပြန်)",
+  "description": "Full-stack ငွေကြေးဆိုင်ရာ dashboard application တစ်ခု တည်ဆောက်ရင်း Next.js App Router ရဲ့ အဓိက feature တွေကို လေ့လာမယ့် course။",
+  "level": "beginner",
+  "estimatedHours": 6,
+  "tags": ["nextjs", "react", "app-router", "myanmar"],
+  "goal": "Public home page၊ login/authentication၊ Postgres database နဲ့ CRUD invoice စီမံခန့်ခွဲမှု ပါဝင်တဲ့ full-stack Next.js application တစ်ခု တည်ဆောက်တတ်စေရန်။",
+  "project": "Desktop နဲ့ mobile နှစ်မျိုးလုံးသုံးနိုင်တဲ့ full-stack ငွေကြေးဆိုင်ရာ dashboard web application။",
+  "prerequisites": [
+    "React နဲ့ JavaScript အခြေခံ နားလည်ထားခြင်း",
+    "Node.js 20.9+၊ GitHub Account နဲ့ Vercel Account ရှိခြင်း"
+  ],
+  "updatedAt": "2026-12-04",
+  "status": "published",
+  "language": "my"
+}

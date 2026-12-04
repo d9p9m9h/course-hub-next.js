@@ -1,8 +1,8 @@
 "use client";
 
-// Client Component because collapsing/expanding solutions requires interactive state.
+// Client Component because collapsing/expanding solutions and quiz-questions requires interactive state.
 import { useState, type ReactNode } from "react";
-import { ChevronDown, ChevronRight, Eye } from "lucide-react";
+import { ChevronDown, ChevronRight, Eye, HelpCircle } from "lucide-react";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
 import {
@@ -12,35 +12,49 @@ import {
 } from "@/components/ui/collapsible";
 
 interface SolutionToggleProps {
+  title?: string;
+  variant?: "solution" | "question";
   children: ReactNode;
 }
 
-export function SolutionToggle({ children }: SolutionToggleProps) {
+export function SolutionToggle({
+  title,
+  variant = "solution",
+  children,
+}: SolutionToggleProps) {
   const [open, setOpen] = useState(false);
+
+  const isQuestion = variant === "question";
+  const heading = title || (isQuestion ? "Quick check" : "Solution");
+  const showLabel = isQuestion ? "Show answer" : "Show solution";
+  const hideLabel = isQuestion ? "Hide answer" : "Hide solution";
+  const Icon = isQuestion ? HelpCircle : Eye;
 
   return (
     <div className="not-prose my-5">
       <Collapsible open={open} onOpenChange={setOpen}>
         <Alert className="bg-muted/40">
-          <Eye className="text-muted-foreground size-4" />
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <AlertTitle className="mb-0">Solution</AlertTitle>
+          <Icon className="text-muted-foreground size-4" />
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <AlertTitle className="mb-0 flex-1 leading-relaxed">
+              {heading}
+            </AlertTitle>
             <CollapsibleTrigger asChild>
               <Button
                 type="button"
                 variant="outline"
                 size="sm"
-                className="h-8 gap-1.5 text-xs"
+                className="h-8 shrink-0 gap-1.5 text-xs"
               >
                 {open ? (
                   <>
                     <ChevronDown className="size-3.5" />
-                    <span>Hide solution</span>
+                    <span>{hideLabel}</span>
                   </>
                 ) : (
                   <>
                     <ChevronRight className="size-3.5" />
-                    <span>Show solution</span>
+                    <span>{showLabel}</span>
                   </>
                 )}
               </Button>

@@ -34,6 +34,8 @@ interface CustomFigureProps extends ComponentPropsWithoutRef<"figure"> {
 
 interface CustomCalloutProps {
   "data-callout-type"?: CalloutType;
+  "data-callout-title"?: string;
+  "data-callout-collapsed"?: string;
   children?: ReactNode;
 }
 
@@ -81,9 +83,13 @@ export async function MarkdownRenderer({
     },
     "callout-block": ({
       "data-callout-type": type = "note",
+      "data-callout-title": title,
+      "data-callout-collapsed": collapsed,
       children,
     }: CustomCalloutProps) => (
-      <CalloutBlock type={type}>{children}</CalloutBlock>
+      <CalloutBlock type={type} title={title} collapsed={collapsed === "true"}>
+        {children}
+      </CalloutBlock>
     ),
     "quiz-block": ({
       "data-quiz-json": rawJson = "",
