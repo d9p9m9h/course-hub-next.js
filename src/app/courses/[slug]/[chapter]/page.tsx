@@ -7,6 +7,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { ChapterSidebar } from "@/components/lesson/chapter-sidebar";
 import { LastVisitedTracker } from "@/components/lesson/last-visited-tracker";
 import { MarkCompleteButton } from "@/components/lesson/mark-complete-button";
+import { ObjectivesToggle } from "@/components/lesson/objectives-toggle";
 import { ReadingProgressBar } from "@/components/lesson/reading-progress-bar";
 import { TableOfContents } from "@/components/lesson/table-of-contents";
 import { MarkdownRenderer } from "@/components/markdown/markdown-renderer";
@@ -87,8 +88,8 @@ export default async function LessonPage({ params }: LessonPageProps) {
       <ReadingProgressBar />
       <LastVisitedTracker courseSlug={course.slug} chapterSlug={chapter.slug} />
 
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:py-10">
-        <div className="flex flex-col gap-10 lg:flex-row lg:items-start">
+      <div className="mx-auto w-full max-w-[1440px] px-4 py-6 sm:px-6 lg:px-8 lg:py-8">
+        <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-8">
           <ChapterSidebar
             courseSlug={course.slug}
             courseTitle={course.title}
@@ -98,9 +99,9 @@ export default async function LessonPage({ params }: LessonPageProps) {
 
           <article
             lang={course.language}
-            className="min-w-0 flex-1 lg:mx-auto lg:max-w-[65ch]"
+            className="w-full min-w-0 flex-1 lg:mx-auto lg:max-w-3xl"
           >
-            <header className="mb-8 border-b pb-6">
+            <header className="mb-6 border-b pb-4">
               <div className="text-muted-foreground flex flex-wrap items-center gap-2 text-xs tabular-nums">
                 <span>Chapter {String(chapter.order).padStart(2, "0")}</span>
                 <span aria-hidden="true">·</span>
@@ -109,25 +110,14 @@ export default async function LessonPage({ params }: LessonPageProps) {
                 <span>~{chapter.readingMinutes} min read</span>
               </div>
 
-              <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance">
+              <h1 className="mt-1.5 text-2xl font-semibold tracking-tight text-balance sm:text-[28px]">
                 {chapter.title}
               </h1>
-              <p className="text-muted-foreground mt-2 text-base leading-relaxed">
+              <p className="text-muted-foreground mt-1.5 text-sm leading-relaxed">
                 {chapter.summary}
               </p>
 
-              {chapter.objectives.length > 0 && (
-                <div className="bg-muted/35 mt-5 rounded-lg border p-4">
-                  <h2 className="text-foreground text-xs font-semibold">
-                    In this chapter you will learn
-                  </h2>
-                  <ul className="text-muted-foreground mt-2 list-disc space-y-1 pl-4 text-sm">
-                    {chapter.objectives.map((objective) => (
-                      <li key={objective}>{objective}</li>
-                    ))}
-                  </ul>
-                </div>
-              )}
+              <ObjectivesToggle objectives={chapter.objectives} />
             </header>
 
             <MarkdownRenderer

@@ -47,7 +47,7 @@ export function TableOfContents({ headings }: TableOfContentsProps) {
   }
 
   return (
-    <aside className="hidden xl:block xl:w-56 xl:shrink-0">
+    <aside className="hidden lg:block lg:w-52 lg:shrink-0 xl:w-56">
       <nav
         aria-label="On this page"
         className="sticky top-20 flex flex-col gap-3"
