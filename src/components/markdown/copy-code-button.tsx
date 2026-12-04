@@ -1,12 +1,32 @@
 "use client";
 
-// Client Component because copying code requires navigator.clipboard and temporary copied state.
+// Client Component because copying code requires clipboard APIs and temporary copied state.
 import { useState } from "react";
 import { Check, Copy } from "lucide-react";
+import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 
 interface CopyCodeButtonProps {
   text: string;
+}
+
+function copyWithTextareaFallback(text: string): boolean {
+  const textarea = document.createElement("textarea");
+  textarea.value = text;
+  textarea.setAttribute("readonly", "");
+  textarea.className = "fixed -left-[9999px] top-0 opacity-0";
+  document.body.appendChild(textarea);
+  textarea.select();
+
+  let succeeded = false;
+  try {
+    succeeded = document.execCommand("copy");
+  } catch {
+    succeeded = false;
+  } finally {
+    document.body.removeChild(textarea);
+  }
+  return succeeded;
 }
 
 export function CopyCodeButton({ text }: CopyCodeButtonProps) {
@@ -14,12 +34,25 @@ export function CopyCodeButton({ text }: CopyCodeButtonProps) {
 
   async function handleCopy() {
     if (!text) return;
-    try {
-      await navigator.clipboard.writeText(text);
+
+    let ok = false;
+    if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(text);
+        ok = true;
+      } catch {
+        ok = copyWithTextareaFallback(text);
+      }
+    } else {
+      ok = copyWithTextareaFallback(text);
+    }
+
+    if (ok) {
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
-    } catch {
+    } else {
       setCopied(false);
+      toast.error("Could not copy code to clipboard");
     }
   }
 

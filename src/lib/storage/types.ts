@@ -37,6 +37,11 @@ export interface ProgressStorage {
     quizIndex: number,
     result: QuizResult
   ): void;
+  clearQuizResult(
+    courseSlug: string,
+    chapterSlug: string,
+    quizIndex: number
+  ): void;
   exportAll(): LearningStoreData;
   importAll(payload: unknown): LearningStoreData;
   subscribe(listener: () => void): () => void;

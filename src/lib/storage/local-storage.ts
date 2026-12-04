@@ -22,14 +22,16 @@ const EMPTY_COURSE_PROGRESS: CourseProgress = Object.freeze({
 
 let cachedRaw: string | null = null;
 let cachedSnapshot: LearningStoreData = EMPTY_STORE;
+let storageBlocked = false;
 const listeners = new Set<() => void>();
 let storageListenerBound = false;
 
 function readRawStorage(): string | null {
-  if (typeof window === "undefined") return null;
+  if (typeof window === "undefined" || storageBlocked) return null;
   try {
     return window.localStorage.getItem(STORAGE_KEY);
   } catch {
+    storageBlocked = true;
     return null;
   }
 }
@@ -42,8 +44,10 @@ function writeRawStorage(data: LearningStoreData): void {
   if (typeof window !== "undefined") {
     try {
       window.localStorage.setItem(STORAGE_KEY, serialized);
+      storageBlocked = false;
     } catch {
-      // Ignore quota/privacy-mode errors; in-memory state still updates for this session.
+      // If localStorage is blocked or full, keep the snapshot in memory for this session.
+      storageBlocked = true;
     }
   }
 
@@ -70,6 +74,10 @@ export function getQuizKey(chapterSlug: string, quizIndex: number): string {
 
 export const localProgressStorage: ProgressStorage = {
   getSnapshot(): LearningStoreData {
+    if (storageBlocked) {
+      return cachedSnapshot;
+    }
+
     const raw = readRawStorage();
     if (raw === cachedRaw) {
       return cachedSnapshot;
@@ -191,6 +199,33 @@ export const localProgressStorage: ProgressStorage = {
             ...course.quizzes,
             [key]: result,
           },
+        },
+      },
+    });
+  },
+
+  clearQuizResult(
+    courseSlug: string,
+    chapterSlug: string,
+    quizIndex: number
+  ): void {
+    const current = this.getSnapshot();
+    const course = current.courses[courseSlug];
+    if (!course) return;
+
+    const key = getQuizKey(chapterSlug, quizIndex);
+    if (!(key in course.quizzes)) return;
+
+    const remainingQuizzes = { ...course.quizzes };
+    delete remainingQuizzes[key];
+
+    writeRawStorage({
+      version: 1,
+      courses: {
+        ...current.courses,
+        [courseSlug]: {
+          ...course,
+          quizzes: remainingQuizzes,
         },
       },
     });

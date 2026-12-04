@@ -51,12 +51,21 @@ export function rehypeCodeBlockMeta() {
         }
 
         if (child.tagName === "pre") {
-          const rawCode = child.properties["data-raw-code"];
-          const language = child.properties["data-language"];
-          if (typeof rawCode === "string") {
-            node.properties["data-raw-code"] = rawCode;
-            delete child.properties["data-raw-code"];
-          }
+          // rehype-parse normalizes HTML data-raw-code attributes to camelCase dataRawCode.
+          const rawCodeProp =
+            child.properties.dataRawCode ?? child.properties["data-raw-code"];
+          const rawCode =
+            typeof rawCodeProp === "string"
+              ? rawCodeProp
+              : readTextContent(child).replace(/\n$/, "");
+
+          const language =
+            child.properties["data-language"] ?? child.properties.dataLanguage;
+
+          node.properties["data-raw-code"] = rawCode;
+          delete child.properties.dataRawCode;
+          delete child.properties["data-raw-code"];
+
           if (typeof language === "string") {
             node.properties["data-language"] = language;
           }

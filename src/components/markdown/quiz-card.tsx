@@ -29,7 +29,7 @@ export function QuizCard({
   quizIndex,
   quiz,
 }: QuizCardProps) {
-  const { getQuizResult, saveQuizResult } = useLearningStore();
+  const { getQuizResult, saveQuizResult, clearQuizResult } = useLearningStore();
   const saved = getQuizResult(courseSlug, chapterSlug, quizIndex);
 
   function handleSelect(optionIndex: number) {
@@ -38,6 +38,10 @@ export function QuizCard({
       isCorrect: optionIndex === quiz.answer,
       answeredAt: new Date().toISOString(),
     });
+  }
+
+  function handleReset() {
+    clearQuizResult(courseSlug, chapterSlug, quizIndex);
   }
 
   return (
@@ -53,12 +57,12 @@ export function QuizCard({
               type="button"
               variant="ghost"
               size="sm"
-              className="text-muted-foreground h-7 gap-1 px-2 text-xs"
-              onClick={() => handleSelect(saved.selectedOption)}
-              aria-label="Review saved answer"
+              className="text-muted-foreground hover:text-foreground h-7 gap-1 px-2 text-xs"
+              onClick={handleReset}
+              aria-label="Reset quiz answer"
             >
               <RotateCcw className="size-3" />
-              <span>Answered</span>
+              <span>Reset</span>
             </Button>
           )}
         </div>

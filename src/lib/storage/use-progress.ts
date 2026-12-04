@@ -83,6 +83,13 @@ export function useLearningStore() {
     []
   );
 
+  const clearQuizResult = useCallback(
+    (courseSlug: string, chapterSlug: string, quizIndex: number) => {
+      localProgressStorage.clearQuizResult(courseSlug, chapterSlug, quizIndex);
+    },
+    []
+  );
+
   const exportAll = useCallback(() => {
     return localProgressStorage.exportAll();
   }, []);
@@ -100,6 +107,7 @@ export function useLearningStore() {
     setChapterComplete,
     setLastVisited,
     saveQuizResult,
+    clearQuizResult,
     exportAll,
     importAll,
   };

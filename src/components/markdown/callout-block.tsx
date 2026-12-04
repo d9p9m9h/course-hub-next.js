@@ -37,7 +37,7 @@ export function CalloutBlock({ type, children }: CalloutBlockProps) {
       <Alert variant={config.variant}>
         <Icon className="size-4" />
         <AlertTitle>{config.title}</AlertTitle>
-        <AlertDescription className="prose prose-sm dark:prose-invert max-w-none">
+        <AlertDescription className="prose prose-sm dark:prose-invert prose-code:rounded prose-code:bg-muted prose-code:px-1.5 prose-code:py-0.5 prose-code:font-mono prose-code:text-[0.875em] prose-code:before:content-none prose-code:after:content-none max-w-none">
           {children}
         </AlertDescription>
       </Alert>
