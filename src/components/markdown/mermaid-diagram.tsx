@@ -12,6 +12,67 @@ interface MermaidDiagramProps {
   code: string;
 }
 
+interface MermaidApi {
+  initialize: (config: Record<string, unknown>) => void;
+  render: (id: string, text: string) => Promise<{ svg: string }>;
+}
+
+declare global {
+  interface Window {
+    mermaid?: MermaidApi;
+  }
+}
+
+let mermaidLoaderPromise: Promise<MermaidApi> | null = null;
+
+function loadMermaid(): Promise<MermaidApi> {
+  if (typeof window === "undefined") {
+    return Promise.reject(new Error("Mermaid requires a browser window"));
+  }
+  if (window.mermaid) {
+    return Promise.resolve(window.mermaid);
+  }
+  if (!mermaidLoaderPromise) {
+    mermaidLoaderPromise = new Promise((resolve, reject) => {
+      const existing = document.querySelector<HTMLScriptElement>(
+        'script[data-mermaid-script="true"]'
+      );
+      if (existing) {
+        if (window.mermaid) {
+          resolve(window.mermaid);
+          return;
+        }
+        existing.addEventListener("load", () => {
+          if (window.mermaid) resolve(window.mermaid);
+          else reject(new Error("Mermaid failed to load"));
+        });
+        existing.addEventListener("error", () =>
+          reject(new Error("Mermaid script load error"))
+        );
+        return;
+      }
+
+      const script = document.createElement("script");
+      script.src = "/vendor/mermaid.min.js";
+      script.async = true;
+      script.dataset.mermaidScript = "true";
+      script.onload = () => {
+        if (window.mermaid) {
+          resolve(window.mermaid);
+        } else {
+          reject(new Error("Mermaid runtime missing after load"));
+        }
+      };
+      script.onerror = () => {
+        mermaidLoaderPromise = null;
+        reject(new Error("Failed to load /vendor/mermaid.min.js"));
+      };
+      document.head.appendChild(script);
+    });
+  }
+  return mermaidLoaderPromise;
+}
+
 export function MermaidDiagram({ code }: MermaidDiagramProps) {
   const { resolvedTheme } = useTheme();
   const rawId = useId();
@@ -28,7 +89,7 @@ export function MermaidDiagram({ code }: MermaidDiagramProps) {
 
     async function renderChart() {
       try {
-        const mermaid = (await import("mermaid")).default;
+        const mermaid = await loadMermaid();
         mermaid.initialize({
           startOnLoad: false,
           securityLevel: "strict",
