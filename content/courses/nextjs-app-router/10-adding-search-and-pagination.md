@@ -17,7 +17,6 @@ objectives:
 
 လေ့လာမယ့် ခေါင်းစဉ်များ
 
-![](https://nextjs.org/_next/static/immutable/media/logo-next-dark.1oybuvpermeie.svg)
 
 Next.js API တွေဖြစ်တဲ့ `useSearchParams`၊ `usePathname` နဲ့ `useRouter` တို့ကို ဘယ်လို အသုံးပြုမလဲဆိုတာ လေ့လာပါမယ်။
 

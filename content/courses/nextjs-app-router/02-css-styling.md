@@ -50,7 +50,7 @@ export default function RootLayout({
 
 Development server ဆက် run နေတုန်းမှာပဲ ပြင်ဆင်ထားတာတွေကို save လုပ်ပြီး browser ထဲမှာ preview ကြည့်လိုက်ပါ။ အခုဆိုရင် home page က အခုလို မြင်ရပါလိမ့်မယ်:
 
-!['Acme' logo၊ ဖော်ပြချက်စာသားနဲ့ login လင့်ခ်တို့ ပါဝင်ပြီး style ထည့်ထားတဲ့ စာမျက်နှာ။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fhome-page-with-tailwind.png&w=1920&q=75)
+!['Acme' logo၊ ဖော်ပြချက်စာသားနဲ့ login လင့်ခ်တို့ ပါဝင်ပြီး style ထည့်ထားတဲ့ စာမျက်နှာ။](/course-assets/nextjs-app-router/learn-dark-home-page-with-tailwind.png)
 
 ဒါပေမယ့် ခဏနေပါဦး၊ CSS rule တွေ ဘာမှ မထည့်ရသေးဘဲနဲ့ ဒီ style တွေက ဘယ်က ရောက်လာတာလဲ။
 

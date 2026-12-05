@@ -298,7 +298,7 @@ export default async function Page() {
 2. Component ဖိုင် (`/app/ui/dashboard/revenue-chart.tsx`) ကို သွားပြီး အထဲက code ကို uncomment လုပ်ပါ။
 3. `localhost:3000/dashboard` ကို စစ်ကြည့်လိုက်ရင် `revenue` data ကို သုံးထားတဲ့ chart တစ်ခုကို မြင်တွေ့ရပါလိမ့်မယ်။
 
-![ပြီးခဲ့တဲ့ 12 လအတွက် စုစုပေါင်း ဝင်ငွေကို ပြသနေတဲ့ revenue chart](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Frecent-revenue.png&w=1920&q=75)
+![ပြီးခဲ့တဲ့ 12 လအတွက် စုစုပေါင်း ဝင်ငွေကို ပြသနေတဲ့ revenue chart](/course-assets/nextjs-app-router/learn-dark-recent-revenue.png)
 
 နောက်ထပ် data တွေ ဆက်ပြီး import လုပ်ကာ dashboard ပေါ်မှာ ပြသကြည့်ကြရအောင်။
 
@@ -362,7 +362,7 @@ export default async function Page() {
 
 Localhost ကို ဝင်ကြည့်လိုက်ရင် database ကနေ နောက်ဆုံး 5 ခုကိုပဲ ပြန်ပေးထားတာ တွေ့ရပါလိမ့်မယ်။ Database ကို တိုက်ရိုက် query လုပ်ခြင်းရဲ့ အားသာချက်တွေကို စတင်မြင်တွေ့နေပြီလို့ မျှော်လင့်ပါတယ်!
 
-![Revenue chart နဲ့ ဘေးချင်းယှဉ် တွဲပြထားတဲ့ နောက်ဆုံးရ ငွေတောင်းခံလွှာ component](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Flatest-invoices.png&w=1920&q=75)
+![Revenue chart နဲ့ ဘေးချင်းယှဉ် တွဲပြထားတဲ့ နောက်ဆုံးရ ငွေတောင်းခံလွှာ component](/course-assets/nextjs-app-router/learn-dark-latest-invoices.png)
 
 > [!teaching] 📘 **`<LatestInvoices/>`** အတွက် data fetch လုပ်ခြင်း
 > **အဓိကအချက်:** `<LatestInvoices />` component အတွက် ရက်စွဲအလိုက် စီထားတဲ့ နောက်ဆုံးရ ငွေတောင်းခံလွှာ 5 စောင်ကိုပဲ ရယူပြသဖို့ `fetchLatestInvoices` function ကို အသုံးပြုရပါတယ်။ Database ထဲက ငွေတောင်းခံလွှာအားလုံးကို ဆွဲထုတ်ပြီး JavaScript နဲ့ စီမယ့်အစား SQL query နဲ့တင် လိုအပ်တဲ့ 5 စောင်ကိုပဲ တိုက်ရိုက် ဖြတ်ယူတာ ဖြစ်ပါတယ်။
@@ -466,7 +466,7 @@ Import လုပ်ဖို့ လိုအပ်မယ့် function နာ�
 
 အရမ်းကောင်းပါတယ်! အခု dashboard overview page အတွက် data အားလုံးကို fetch လုပ်ပြီးသွားပါပြီ။ Page က အခုလိုမျိုး မြင်ရသင့်ပါတယ်-
 
-![Data အားလုံး fetch လုပ်ပြီးသား Dashboard page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fcomplete-dashboard.png&w=1920&q=75)
+![Data အားလုံး fetch လုပ်ပြီးသား Dashboard page](/course-assets/nextjs-app-router/learn-dark-complete-dashboard.png)
 
 ဒါပေမဲ့... သတိထားရမယ့် အချက် 2 ချက် ရှိပါတယ်-
 
@@ -498,7 +498,7 @@ Import လုပ်ဖို့ လိုအပ်မယ့် function နာ�
 
 "Waterfall" ဆိုတာ ရှေ့ request ပြီးဆုံးမှသာ နောက် request ကို စတင်နိုင်တဲ့ network request အစဉ်လိုက်ကို ဆိုလိုတာပါ။ Data fetching အခြေအနေမှာတော့ ရှေ့ request က data ပြန်ပေးပြီးမှသာ နောက် request တစ်ခုချင်းစီကို စတင်နိုင်တာ ဖြစ်ပါတယ်။
 
-![အစဉ်လိုက် data fetch လုပ်ခြင်းနဲ့ တစ်ပြိုင်နက်တည်း data fetch လုပ်ခြင်းတို့ရဲ့ အချိန်ကြာမြင့်မှုကို ပြသထားတဲ့ diagram](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fsequential-parallel-data-fetching.png&w=3840&q=75)
+![အစဉ်လိုက် data fetch လုပ်ခြင်းနဲ့ တစ်ပြိုင်နက်တည်း data fetch လုပ်ခြင်းတို့ရဲ့ အချိန်ကြာမြင့်မှုကို ပြသထားတဲ့ diagram](/course-assets/nextjs-app-router/learn-dark-sequential-parallel-data-fetching.png)
 
 ဥပမာအားဖြင့် `fetchLatestInvoices()` စတင် run နိုင်ဖို့အတွက် `fetchRevenue()` လုပ်ဆောင်ပြီးစီးတာကို စောင့်ဆိုင်းရပါတယ်၊ စသည်ဖြင့်ပေါ့။
 

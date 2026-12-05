@@ -89,7 +89,7 @@ Project ကို လေ့လာကြည့်ဖို့ အချိန်�
 
 Project ထဲမှာ အောက်ပါ folder ဖွဲ့စည်းပုံ ရှိနေတာကို တွေ့ရပါလိမ့်မယ်:
 
-![အဓိက folder တွေနဲ့ ဖိုင် (file) တွေဖြစ်တဲ့ app၊ public နဲ့ config ဖိုင်တွေကို ပြသထားတဲ့ dashboard project ရဲ့ folder ဖွဲ့စည်းပုံ။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Flearn-folder-structure.png&w=3840&q=75)
+![အဓိက folder တွေနဲ့ ဖိုင် (file) တွေဖြစ်တဲ့ app၊ public နဲ့ config ဖိုင်တွေကို ပြသထားတဲ့ dashboard project ရဲ့ folder ဖွဲ့စည်းပုံ။](/course-assets/nextjs-app-router/learn-dark-learn-folder-structure.png)
 
 - **`/app`**: Application အတွက် route တွေ၊ component တွေနဲ့ logic တွေ အားလုံး ပါဝင်ပြီး အများဆုံး အလုပ်လုပ်ရမယ့် နေရာဖြစ်ပါတယ်။
 - **`/app/lib`**: ပြန်လည်အသုံးပြုနိုင်တဲ့ utility function တွေနဲ့ data fetching function တွေလိုမျိုး application ထဲမှာ အသုံးပြုတဲ့ function တွေ ပါဝင်ပါတယ်။
@@ -248,7 +248,7 @@ pnpm dev
 
 Browser မှာ [http://localhost:3000](http://localhost:3000/) ကို ဖွင့်ကြည့်ပါ။ Home page က အခုလို တမင် styling မထည့်ရသေးတဲ့ ပုံစံမျိုး ပေါ်နေသင့်ပါတယ်:
 
-!['Acme' ဆိုတဲ့ ခေါင်းစဉ်၊ ဖော်ပြချက်စာသားနဲ့ login link တို့ ပါဝင်တဲ့ styling မထည့်ရသေးတဲ့ page။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Facme-unstyled.png&w=3840&q=75)
+!['Acme' ဆိုတဲ့ ခေါင်းစဉ်၊ ဖော်ပြချက်စာသားနဲ့ login link တို့ ပါဝင်တဲ့ styling မထည့်ရသေးတဲ့ page။](/course-assets/nextjs-app-router/learn-dark-acme-unstyled.png)
 
 > [!teaching] 📘 Development Server ကို Run ခြင်း
 > **အဓိကအချက်:** Project ကို ဖန်တီးပြီးနောက် browser ပေါ်မှာ တကယ် run ကြည့်နိုင်ဖို့ `pnpm i` နဲ့ project ရဲ့ package တွေကို အရင် install လုပ်ပြီး `pnpm dev` နဲ့ Next.js development server ကို port `3000` ပေါ်မှာ စတင်ဖွင့်လှစ်ရပါတယ်။ အဲဒီနောက် browser မှာ `http://localhost:3000` ကို ဖွင့်လိုက်ရင် `'Acme'` ခေါင်းစဉ်၊ ဖော်ပြချက်စာသားနဲ့ login link ပါတဲ့ page ကို မြင်တွေ့ရမှာ ဖြစ်ပါတယ်။

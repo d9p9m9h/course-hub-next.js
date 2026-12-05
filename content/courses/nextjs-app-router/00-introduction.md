@@ -14,7 +14,7 @@ Next.js Foundations course မှ ကြိုဆိုပါတယ်! ဒီ�
 
 ## တည်ဆောက်ကြမယ့်အရာ (What we'll be building)
 
-![desktop နဲ့ mobile version တွေကို ပြသထားတဲ့ dashboard project ရဲ့ screenshot များ။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fdashboard.png&w=3840&q=75)
+![desktop နဲ့ mobile version တွေကို ပြသထားတဲ့ dashboard project ရဲ့ screenshot များ။](/course-assets/nextjs-app-router/learn-dark-dashboard.png)
 
 ဒီ course အတွက် အောက်ပါတို့ ပါဝင်တဲ့ ငွေကြေးဆိုင်ရာ dashboard တစ်ခုကို တည်ဆောက်ကြပါမယ်:
 

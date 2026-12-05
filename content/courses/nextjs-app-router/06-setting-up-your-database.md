@@ -17,11 +17,9 @@ Dashboard ပေါ်မှာ ဆက်လက်မလုပ်ဆောင်
 
 လေ့လာမယ့် ခေါင်းစဉ်များ
 
-![](https://nextjs.org/_next/static/immutable/media/logo-github-dark.1k-70sin_m3qn.svg)
 
 Project ကို GitHub ပေါ် push လုပ်ပါ။
 
-![](https://nextjs.org/_next/static/immutable/media/logo-vercel-dark.3bae9lxmoeqty.svg)
 
 Vercel အကောင့်တစ်ခု ပြင်ဆင်ပြီး instant preview တွေနဲ့ deployment တွေအတွက် GitHub repo ကို ချိတ်ဆက်ပါ။
 
@@ -99,15 +97,15 @@ Repository ပြင်ဆင်သတ်မှတ်ရာမှာ အကူ�
 
 နောက်တစ်ဆင့်အနေနဲ့ ခုနက ဖန်တီးထားတဲ့ GitHub repository ကို ရွေးချယ်ပြီး **import** လုပ်နိုင်တဲ့ ဒီမျက်နှာပြင်ဆီ ရောက်ရှိသွားပါလိမ့်မယ်:
 
-![User ရဲ့ GitHub Repository စာရင်းနဲ့ import project မျက်နှာပြင်ကို ပြသနေတဲ့ Vercel Dashboard screenshot](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fimport-git-repo.png&w=1920&q=75)
+![User ရဲ့ GitHub Repository စာရင်းနဲ့ import project မျက်နှာပြင်ကို ပြသနေတဲ့ Vercel Dashboard screenshot](/course-assets/nextjs-app-router/learn-dark-import-git-repo.png)
 
 Project ကို နာမည်ပေးပြီး **Deploy** ကို နှိပ်ပါ။
 
-![Project name field နဲ့ deploy button ကို ပြသနေတဲ့ Deployment မျက်နှာပြင်](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fconfigure-project.png&w=1920&q=75)
+![Project name field နဲ့ deploy button ကို ပြသနေတဲ့ Deployment မျက်နှာပြင်](/course-assets/nextjs-app-router/learn-dark-configure-project.png)
 
 ဟေး! 🎉 သင့် project ကို အခု deploy လုပ်ပြီးသွားပါပြီ။
 
-![Project name၊ domain နဲ့ deployment အခြေအနေကို ပြသနေတဲ့ Project overview မျက်နှာပြင်](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fdeployed-project.png&w=1920&q=75)
+![Project name၊ domain နဲ့ deployment အခြေအနေကို ပြသနေတဲ့ Project overview မျက်နှာပြင်](/course-assets/nextjs-app-router/learn-dark-deployed-project.png)
 
 GitHub repository ကို ချိတ်ဆက်ထားခြင်းအားဖြင့် **main** branch ဆီ ပြောင်းလဲမှုတွေ push လုပ်လိုက်တိုင်း Vercel က ဘာ configuration မှ မလိုဘဲ application ကို အလိုအလျောက် redeploy လုပ်ပေးသွားမှာ ဖြစ်ပါတယ်။ Pull request တွေ ဖွင့်တဲ့အခါမှာလည်း [instant preview URL တွေ](https://vercel.com/docs/deployments/environments#preview-environment-pre-production#preview-urls) ကို ရရှိမှာဖြစ်ပြီး ဒါတွေက deployment error တွေကို စောစီးစွာ ရှာဖွေတွေ့ရှိစေနိုင်သလို အကြံပြုချက်ရယူဖို့အတွက် team member တွေဆီ project ရဲ့ preview ကို မျှဝေပေးနိုင်စေပါတယ်။
 
@@ -140,15 +138,15 @@ GitHub repository ကို ချိတ်ဆက်ထားခြင်းအ�
 
 နောက်တစ်ဆင့်အနေနဲ့ database တစ်ခု ပြင်ဆင်သတ်မှတ်ဖို့ **Continue to Dashboard** ကို နှိပ်ပြီး project dashboard ထဲက **Storage** tab ကို ရွေးချယ်ပါ။ **Create Database** ကို ရွေးချယ်ပါ။ သင့် Vercel အကောင့် ဖန်တီးခဲ့တဲ့ အချိန်ပေါ် မူတည်ပြီး Neon ဒါမှမဟုတ် Supabase လိုမျိုး ရွေးချယ်စရာတွေကို တွေ့ရနိုင်ပါတယ်။ နှစ်သက်ရာ provider ကို ရွေးချယ်ပြီး **Continue** ကို နှိပ်ပါ။
 
-![KV၊ Blob နဲ့ Edge Config တို့နဲ့အတူ Postgres ရွေးချယ်စရာကို ပြသနေတဲ့ Connect Store မျက်နှာပြင်](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fcreate-database.png&w=1920&q=75)
+![KV၊ Blob နဲ့ Edge Config တို့နဲ့အတူ Postgres ရွေးချယ်စရာကို ပြသနေတဲ့ Connect Store မျက်နှာပြင်](/course-assets/nextjs-app-router/learn-dark-create-database.png)
 
 လိုအပ်ရင် region နဲ့ storage plan ကို ရွေးချယ်ပါ။ Vercel project တွေအားလုံးအတွက် [default region](https://vercel.com/docs/functions/configuring-functions/region) က **Washington D.C (iad1)** ဖြစ်ပြီး data request တွေအတွက် [နှောင့်နှေးကြန့်ကြာမှု (latency)](https://developer.mozilla.org/en-US/docs/Web/Performance/Understanding_latency) ကို လျှော့ချဖို့ ရွေးချယ်လို့ရနိုင်ရင် ဒါကို ရွေးချယ်ဖို့ အကြံပြုပါတယ်။
 
-![Database နာမည်နဲ့ region ကို ပြသနေတဲ့ Database ဖန်တီးမှု modal](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fdatabase-region.png&w=1920&q=75)
+![Database နာမည်နဲ့ region ကို ပြသနေတဲ့ Database ဖန်တီးမှု modal](/course-assets/nextjs-app-router/learn-dark-database-region.png)
 
 ချိတ်ဆက်ပြီးသွားရင် `.env.local` tab ဆီ သွားပြီး **Show secret** နဲ့ **Copy Snippet** ကို နှိပ်ပါ။ Copy မကူးခင် လျှို့ဝှက်အချက်အလက်တွေကို ဖော်ပြဖို့ သေချာအောင် လုပ်ပါ။
 
-![ဝှက်ထားတဲ့ database လျှို့ဝှက်အချက်အလက် (database secrets) တွေကို ပြသနေတဲ့ .env.local tab](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fdatabase-dashboard.png&w=1920&q=75)
+![ဝှက်ထားတဲ့ database လျှို့ဝှက်အချက်အလက် (database secrets) တွေကို ပြသနေတဲ့ .env.local tab](/course-assets/nextjs-app-router/learn-dark-database-dashboard.png)
 
 သင့် code editor ဆီ သွားပြီး `.env.example` ဖိုင် (file) ကို **`.env`** လို့ နာမည်ပြောင်းပါ။ Vercel ကနေ copy ကူးလာတဲ့ အကြောင်းအရာတွေကို paste ထည့်လိုက်ပါ။
 

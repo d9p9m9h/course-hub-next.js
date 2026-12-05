@@ -2,5 +2,5 @@
   "name": "Course Hub",
   "description": "A personal, self-paced learning hub built from local Markdown courses.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

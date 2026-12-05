@@ -21,7 +21,6 @@ objectives:
 
 Server-side form validation ကို ဘယ်လို အကောင်အထည်ဖော်မလဲ။
 
-![](https://nextjs.org/_next/static/immutable/media/logo-react-dark.1kumm5o_446uk.svg)
 
 Form errors တွေကို ကိုင်တွယ်ပြီး user ဆီ ပြသဖို့ React `useActionState` hook ကို ဘယ်လို သုံးမလဲ။
 
@@ -505,7 +504,7 @@ export async function createInvoice(prevState: State, formData: FormData) {
 
 အထက်ပါ ဥပမာကို အသုံးပြုပြီး ကျန်ရှိနေတဲ့ form field တွေမှာ error တွေ ထည့်သွင်းပါ။ Field တစ်ခုခု ကျန်နေခဲ့ရင် form ရဲ့ အောက်ခြေမှာလည်း message တစ်ခု ပြသသင့်ပါတယ်။ UI က အောက်ပါအတိုင်း မြင်တွေ့ရသင့်ပါတယ်:
 
-![Field တစ်ခုချင်းစီအတွက် error message တွေ ပြသနေတဲ့ ငွေတောင်းခံလွှာ (invoice) ဖန်တီးမှု form။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fform-validation-page.png&w=1920&q=75)
+![Field တစ်ခုချင်းစီအတွက် error message တွေ ပြသနေတဲ့ ငွေတောင်းခံလွှာ (invoice) ဖန်တီးမှု form။](/course-assets/nextjs-app-router/learn-dark-form-validation-page.png)
 
 အဆင်သင့်ဖြစ်ပြီဆိုရင် aria labels တွေကို မှန်မှန်ကန်ကန် သုံးထားမထား စစ်ဆေးဖို့ `pnpm lint` ကို run လိုက်ပါ။
 

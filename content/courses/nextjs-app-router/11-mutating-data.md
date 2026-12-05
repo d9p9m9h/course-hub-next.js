@@ -18,8 +18,6 @@ objectives:
 
 လေ့လာမယ့် ခေါင်းစဉ်များ
 
-![](https://nextjs.org/_next/static/immutable/media/logo-react-dark.1kumm5o_446uk.svg)
-
 React Server Actions ဆိုတာ ဘာလဲနဲ့ data ကို ပြောင်းလဲပြင်ဆင် (mutate) ရာမှာ အဲဒါတွေကို ဘယ်လို အသုံးပြုရမလဲ။
 
 Form တွေနဲ့ Server Components တွေကို ဘယ်လို တွဲဖက်အသုံးပြုရမလဲ။
@@ -151,7 +149,7 @@ Data Encryption။
 
 စတင်ဖို့အတွက် `/invoices` folder ထဲမှာ `page.tsx` ဖိုင် (file) တစ်ခုနဲ့ `/create` လို့ခေါ်တဲ့ route segment အသစ်တစ်ခု ထပ်ထည့်ပါ:
 
-![Invoices folder ထဲမှာ ထပ်ဆင့်ထည့်ထားတဲ့ create folder နဲ့ အဲဒီအထဲမှာ page.tsx ဖိုင် ရှိနေပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fcreate-invoice-route.png&w=3840&q=75)
+![Invoices folder ထဲမှာ ထပ်ဆင့်ထည့်ထားတဲ့ create folder နဲ့ အဲဒီအထဲမှာ page.tsx ဖိုင် ရှိနေပုံ](/course-assets/nextjs-app-router/learn-dark-create-invoice-route.png)
 
 ငွေတောင်းခံလွှာအသစ်တွေ ဖန်တီးဖို့ ဒီ route ကို အသုံးပြုရမှာ ဖြစ်ပါတယ်။ `page.tsx` ဖိုင်ထဲမှာ အောက်ပါ code ကို paste လုပ်ပြီး အချိန်အနည်းငယ်ပေးကာ လေ့လာကြည့်ပါ:
 
@@ -194,7 +192,7 @@ export default async function Page() {
 
 [http://localhost:3000/dashboard/invoices/create](http://localhost:3000/dashboard/invoices/create) မှာ အောက်ပါ UI ကို မြင်တွေ့ရမှာ ဖြစ်ပါတယ်:
 
-![breadcrumbs နဲ့ form ပါဝင်တဲ့ Create invoices page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fcreate-invoice-page.png&w=1920&q=75)
+![breadcrumbs နဲ့ form ပါဝင်တဲ့ Create invoices page](/course-assets/nextjs-app-router/learn-dark-create-invoice-page.png)
 
 > [!teaching] 📘 1. Route အသစ်နဲ့ form တစ်ခု ဖန်တီးခြင်း
 > **အဓိကအချက်:** ငွေတောင်းခံလွှာအသစ် ဖန်တီးမယ့် route အတွက် `/invoices` folder ထဲမှာ `page.tsx` ဖိုင်ပါတဲ့ `/create` route segment အသစ်တစ်ခု ထည့်သွင်းရပါတယ်။ ဒီ `page.tsx` ဟာ `customers` data ကို fetch လုပ်ပြီး ကြိုတင်ဖန်တီးထားတဲ့ `<Form>` component ဆီ ပေးပို့ပြသပေးတဲ့ Server Component တစ်ခု ဖြစ်ပါတယ်။
@@ -637,7 +635,7 @@ Segment နာမည် အတိအကျကို ကြိုမသိထာ�
 
 `/invoices` folder ထဲမှာ `[id]` လို့ခေါ်တဲ့ dynamic route အသစ်တစ်ခု ဖန်တီးပြီး အဲဒီအထဲမှာ `page.tsx` ဖိုင်ပါတဲ့ `edit` လို့ခေါ်တဲ့ route အသစ်တစ်ခု ထပ်ဖန်တီးပါ။ ဖိုင်ဖွဲ့စည်းပုံ (file structure) က အောက်ပါအတိုင်း ဖြစ်သင့်ပါတယ်:
 
-![Invoices folder ထဲမှာ ထပ်ဆင့်ထည့်ထားတဲ့ [id] folder နဲ့ အဲဒီအထဲမှာ edit folder ရှိနေပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fedit-invoice-route.png&w=3840&q=75)
+![Invoices folder ထဲမှာ ထပ်ဆင့်ထည့်ထားတဲ့ [id] folder နဲ့ အဲဒီအထဲမှာ edit folder ရှိနေပုံ](/course-assets/nextjs-app-router/learn-dark-edit-invoice-route.png)
 
 `<Table>` component ထဲမှာ table record တွေကနေ ငွေတောင်းခံလွှာရဲ့ `id` ကို လက်ခံရယူတဲ့ `<UpdateInvoice />` button တစ်ခု ရှိနေတာကို သတိထားမိပါလိမ့်မယ်။
 
@@ -804,7 +802,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
 
 ကောင်းပါပြီ! အခု အားလုံး မှန်မှန်ကန်ကန် ချိတ်ဆက်ပြီးမပြီး စမ်းသပ်ကြည့်ကြရအောင်။ [http://localhost:3000/dashboard/invoices](http://localhost:3000/dashboard/invoices) ဆီ သွားပြီး ငွေတောင်းခံလွှာတစ်စောင်ကို ပြင်ဆင် (edit) ဖို့ ခဲတံ (Pencil) icon ပေါ် click နှိပ်ပါ။ Page ပြောင်းသွားပြီးတဲ့နောက် ငွေတောင်းခံလွှာ အသေးစိတ်အချက်အလက်တွေနဲ့ ကြိုတင်ဖြည့်သွင်းထားတဲ့ form တစ်ခုကို မြင်တွေ့ရမှာ ဖြစ်ပါတယ်:
 
-![breadcrumbs နဲ့ form ပါဝင်တဲ့ Edit invoices page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fedit-invoice-page.png&w=1920&q=75)
+![breadcrumbs နဲ့ form ပါဝင်တဲ့ Edit invoices page](/course-assets/nextjs-app-router/learn-dark-edit-invoice-page.png)
 
 URL လိပ်စာဟာလည်း အခုလို `id` တစ်ခုနဲ့ update ဖြစ်သွားသင့်ပါတယ်: `http://localhost:3000/dashboard/invoice/uuid/edit`
 

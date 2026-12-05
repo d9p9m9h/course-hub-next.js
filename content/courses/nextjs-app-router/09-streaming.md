@@ -31,11 +31,11 @@ Application ထဲမှာ React Suspense boundary တွေကို ဘယ်
 
 Streaming ဆိုတာ route တစ်ခုကို ပိုသေးငယ်တဲ့ "chunks" အပိုင်းလေးတွေအဖြစ် ခွဲထုတ်ပြီး အဆင်သင့်ဖြစ်လာတာနဲ့အမျှ server ကနေ client ဆီကို တစ်စတစ်စ stream လုပ်ပေးပို့နိုင်တဲ့ data ပေးပို့မှုနည်းပညာတစ်ခု ဖြစ်ပါတယ်။
 
-![sequential data fetching နဲ့ parallel data fetching တို့ရဲ့ ကြာချိန်ကို ပြသထားတဲ့ diagram](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fserver-rendering-with-streaming.png&w=3840&q=75)
+![sequential data fetching နဲ့ parallel data fetching တို့ရဲ့ ကြာချိန်ကို ပြသထားတဲ့ diagram](/course-assets/nextjs-app-router/learn-dark-server-rendering-with-streaming.png)
 
 Streaming လုပ်ခြင်းအားဖြင့် နှေးကွေးတဲ့ data request တွေက page တစ်ခုလုံးကို ပိတ်ဆို့ထားတာမျိုး မဖြစ်အောင် တားဆီးနိုင်ပါတယ်။ ဒါက user ကို UI တစ်ခုခု ပြသနိုင်ဖို့ data အားလုံး load ပြီးတဲ့အထိ စောင့်နေစရာမလိုဘဲ page ရဲ့ အစိတ်အပိုင်းတချို့ကို မြင်တွေ့ပြီး အသုံးပြုနိုင်စေပါတယ်။
 
-![sequential data fetching နဲ့ parallel data fetching တို့ရဲ့ ကြာချိန်ကို ပြသထားတဲ့ diagram](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fserver-rendering-with-streaming-chart.png&w=3840&q=75)
+![sequential data fetching နဲ့ parallel data fetching တို့ရဲ့ ကြာချိန်ကို ပြသထားတဲ့ diagram](/course-assets/nextjs-app-router/learn-dark-server-rendering-with-streaming-chart.png)
 
 Component တစ်ခုချင်းစီကို _chunk_ တစ်ခုအဖြစ် သတ်မှတ်နိုင်တာကြောင့် Streaming က React ရဲ့ component ပုံစံနဲ့ ကောင်းကောင်း တွဲဖက်အလုပ်လုပ်ပါတယ်။
 
@@ -106,7 +106,7 @@ export default function Loading() {
 
 [http://localhost:3000/dashboard](http://localhost:3000/dashboard) ကို refresh လုပ်လိုက်ပါ၊ အခုလို မြင်ရပါလိမ့်မယ်:
 
-!['Loading...' စာသားပါတဲ့ Dashboard page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Floading-page.png&w=1920&q=75)
+!['Loading...' စာသားပါတဲ့ Dashboard page](/course-assets/nextjs-app-router/learn-dark-loading-page.png)
 
 ဒီနေရာမှာ အချက်အနည်းငယ် ဖြစ်ပျက်နေပါတယ်:
 
@@ -154,7 +154,7 @@ export default function Loading() {
 
 ပြီးရင် [http://localhost:3000/dashboard](http://localhost:3000/dashboard) ကို refresh လုပ်လိုက်ပါ၊ အခုလို မြင်ရပါလိမ့်မယ်:
 
-![loading skeleton တွေပါတဲ့ Dashboard page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Floading-page-with-skeleton.png&w=1920&q=75)
+![loading skeleton တွေပါတဲ့ Dashboard page](/course-assets/nextjs-app-router/learn-dark-loading-page-with-skeleton.png)
 
 > [!teaching] 📘 Loading skeleton တွေ ထည့်သွင်းခြင်း
 > **အဓိကအချက်:** `Loading…` စာသားသက်သက် ပြသမယ့်အစား တကယ့် UI ရဲ့ ပုံသဏ္ဌာန်ကို ရိုးရှင်းအောင် ဖန်တီးထားတဲ့ loading skeleton (`<DashboardSkeleton>`) ကို `loading.tsx` ထဲမှာ ထည့်သွင်းပြသခြင်း ဖြစ်ပါတယ်။ `loading.tsx` ထဲမှာ ထည့်ထားတဲ့ ဘယ် UI မဆို static ဖိုင်ရဲ့ တစ်စိတ်တစ်ပိုင်းအဖြစ် ထည့်သွင်းခံရပြီး server ကနေ client ဆီ အရင်ဆုံး ပေးပို့ပြသပေးပါတယ်။
@@ -184,7 +184,7 @@ export default function Loading() {
 
 ဒါကို [Route Groups](https://nextjs.org/docs/app/building-your-application/routing/route-groups) နဲ့ ပြောင်းလဲနိုင်ပါတယ်။ Dashboard folder ထဲမှာ `/(overview)` လို့ခေါ်တဲ့ folder အသစ်တစ်ခု ဖန်တီးပါ။ ပြီးရင် `loading.tsx` နဲ့ `page.tsx` ဖိုင်တွေကို အဲဒီ folder ထဲ ရွှေ့ထည့်လိုက်ပါ:
 
-![ကွင်းစကွင်းပိတ်သုံးပြီး route group ဖန်တီးပုံကို ပြသထားတဲ့ Folder structure](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Froute-group.png&w=3840&q=75)
+![ကွင်းစကွင်းပိတ်သုံးပြီး route group ဖန်တီးပုံကို ပြသထားတဲ့ Folder structure](/course-assets/nextjs-app-router/learn-dark-route-group.png)
 
 အခုဆိုရင် `loading.tsx` ဖိုင်က dashboard overview page အပေါ်မှာပဲ သက်ရောက်တော့မှာ ဖြစ်ပါတယ်။
 
@@ -336,7 +336,7 @@ export default async function RevenueChart() { // Make component async, remove t
 
 အခု page ကို refresh လုပ်ကြည့်ပါ၊ `<RevenueChart>` အတွက် fallback skeleton ကို ပြသနေချိန်မှာပဲ dashboard အချက်အလက်တွေကို ချက်ချင်းနီးပါး မြင်တွေ့ရပါလိမ့်မယ်:
 
-![revenue chart skeleton နဲ့ load ပြီးသား Card နဲ့ Latest Invoices component တွေပါတဲ့ Dashboard page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Floading-revenue-chart.png&w=1920&q=75)
+![revenue chart skeleton နဲ့ load ပြီးသား Card နဲ့ Latest Invoices component တွေပါတဲ့ Dashboard page](/course-assets/nextjs-app-router/learn-dark-loading-revenue-chart.png)
 
 > [!teaching] 📘 Component တစ်ခုကို streaming လုပ်ခြင်း
 > **အဓိကအချက်:** Page တစ်ခုလုံးကို stream လုပ်မယ့်အစား React `<Suspense>` ကိုသုံးပြီး သတ်မှတ်ထားတဲ့ component တစ်ခုချင်းစီကိုပဲ ပိုအသေးစိတ်ကျကျ streaming လုပ်နိုင်ပါတယ်။ နှေးကွေးတဲ့ `fetchRevenue()` data request ကို `page.tsx` ကနေ `<RevenueChart>` component ထဲ ရွှေ့ပြီး `<RevenueChart />` ကို `<Suspense fallback={<RevenueChartSkeleton />}>` နဲ့ ခြုံပတ်ပေးခြင်းအားဖြင့် ကျန်တဲ့ page UI ကို ချက်ချင်းပြသထားနိုင်ပါတယ်။

@@ -16,7 +16,6 @@ objectives:
 
 လေ့လာမယ့် ခေါင်းစဉ်များ
 
-![](https://nextjs.org/_next/static/immutable/media/logo-next-dark.1oybuvpermeie.svg)
 
 `next/link` component ကို ဘယ်လို သုံးမလဲ။
 

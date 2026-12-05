@@ -28,7 +28,7 @@ Website တစ်ခုရဲ့ ဒီဇိုင်းပိုင်းမ�
 
 [Cumulative Layout Shift](https://vercel.com/blog/how-core-web-vitals-affect-seo) ဆိုတာ website တစ်ခုရဲ့ စွမ်းဆောင်ရည်နဲ့ အသုံးပြုသူအတွေ့အကြုံ (user experience) ကို အကဲဖြတ်ဖို့ Google က သုံးတဲ့ တိုင်းတာချက် (metric) တစ်ခု ဖြစ်ပါတယ်။ Font တွေနဲ့ ပတ်သက်ရင် browser က စစချင်းမှာ စာသားတွေကို fallback font ဒါမှမဟုတ် system font နဲ့ အရင် render လုပ်ပြထားပြီး၊ custom font ကို load လုပ်ပြီးသွားမှ အစားထိုး ပြောင်းလဲလိုက်တဲ့အခါ layout shift ဖြစ်တတ်ပါတယ်။ အဲဒီလို ပြောင်းလဲလိုက်တာကြောင့် စာလုံးအရွယ်အစား၊ အကွာအဝေး ဒါမှမဟုတ် layout တွေ ပြောင်းသွားပြီး ဘေးပတ်လည်က element တွေ နေရာရွေ့သွားစေနိုင်ပါတယ်။
 
-![စာမျက်နှာ စတင် load လုပ်ချိန်နဲ့ နောက်ပိုင်း custom font ကို load လုပ်ပြီးချိန်မှာ layout shift ဖြစ်သွားတာကို ပြထားတဲ့ နမူနာ UI ပုံ။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Ffont-layout-shift.png&w=3840&q=75)
+![စာမျက်နှာ စတင် load လုပ်ချိန်နဲ့ နောက်ပိုင်း custom font ကို load လုပ်ပြီးချိန်မှာ layout shift ဖြစ်သွားတာကို ပြထားတဲ့ နမူနာ UI ပုံ။](/course-assets/nextjs-app-router/learn-dark-font-layout-shift.png)
 
 `next/font` module ကို သုံးတဲ့အခါ Next.js က application ထဲက font တွေကို အလိုအလျောက် optimize လုပ်ပေးပါတယ်။ Build time မှာပဲ font ဖိုင်တွေကို download ဆွဲထားပြီး တခြား static asset တွေနဲ့အတူ host လုပ်ထားပေးတာ ဖြစ်ပါတယ်။ ဆိုလိုတာက user တစ်ယောက် ကိုယ့် application ကို ဝင်ကြည့်တဲ့အခါ စွမ်းဆောင်ရည်ကို ထိခိုက်စေမယ့် font အတွက် အပို network request တွေ ထပ်ပို့စရာ မလိုတော့ပါဘူး။
 
@@ -339,7 +339,7 @@ Mobile screen တွေမှာ ပုံကို DOM ထဲကနေ ဖယ�
 
 အခုဆိုရင် home page က အောက်ပါပုံစံအတိုင်း မြင်ရမှာ ဖြစ်ပါတယ်:
 
-![Custom font နဲ့ hero image ထည့်သွင်းပြီး style လုပ်ထားတဲ့ home page ပုံ။](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fhome-page-with-hero.png&w=1920&q=75)
+![Custom font နဲ့ hero image ထည့်သွင်းပြီး style လုပ်ထားတဲ့ home page ပုံ။](/course-assets/nextjs-app-router/learn-dark-home-page-with-hero.png)
 
 > [!teaching] 📘 Desktop hero image ထည့်သွင်းခြင်း
 > **အဓိကအချက်:** `/public` folder ထဲက `hero-desktop.png` ကို `/app/page.tsx` မှာ `next/image` ကနေ `<Image>` component import လုပ်ပြီး ထည့်သွင်းအသုံးပြုရပါတယ်။ ဒီလိုထည့်ရာမှာ layout shift မဖြစ်အောင် မူရင်းပုံဖိုင်အစစ်ရဲ့ aspect ratio နဲ့ တစ်ထပ်တည်းတူညီတဲ့ `width` နဲ့ `height` ကို သတ်မှတ်ပေးရပြီး Tailwind class တွေဖြစ်တဲ့ `hidden` နဲ့ `md:block` ကို သုံးပြီး desktop screen မှာပဲ ပြသအောင် ထိန်းချုပ်ထားပါတယ်။

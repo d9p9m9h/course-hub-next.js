@@ -185,7 +185,7 @@ export default function Error({
 
 ငွေတောင်းခံလွှာတစ်ခုကို ထပ်ပြီး ဖျက်ဖို့ ကြိုးစားတဲ့အခါ အောက်ပါ UI ကို မြင်ရပါလိမ့်မယ်:
 
-![လက်ခံတဲ့ prop တွေကို ပြသနေတဲ့ error.tsx ဖိုင်](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Ferror-page.png&w=1920&q=75)
+![လက်ခံတဲ့ prop တွေကို ပြသနေတဲ့ error.tsx ဖိုင်](/course-assets/nextjs-app-router/learn-dark-error-page.png)
 
 > [!teaching] 📘 `error.tsx` နဲ့ error အားလုံးကို ကိုင်တွယ်ဖြေရှင်းခြင်း
 > **အဓိကအချက်:** Next.js ရဲ့ အထူးဖိုင်ဖြစ်တဲ့ `error.tsx` ဟာ route segment တစ်ခုအတွက် UI boundary တစ်ခုကို သတ်မှတ်ပေးပြီး မမျှော်လင့်ထားတဲ့ error တွေအားလုံးကို ဖမ်းယူပေးတဲ့ **catch-all** အဖြစ် လုပ်ဆောင်ပါတယ်။ ဒီဖိုင်ဟာ Client Component ဖြစ်ဖို့ လိုအပ်ပြီး ဖြစ်ပွားတဲ့ error အချက်အလက်ကို ကိုင်ထားတဲ့ `error` prop နဲ့ route segment ကို re-render လုပ်ဖို့ ကြိုးစားပေးတဲ့ `reset` function prop ဆိုပြီး prop နှစ်ခုကို လက်ခံအသုံးပြုပါတယ်။
@@ -273,7 +273,7 @@ export default async function Page(props: { params: Promise<{ id: string }> }) {
 
 ပြီးနောက် user ကို error UI ပြသဖို့ `/edit` folder ထဲမှာ `not-found.tsx` ဖိုင်တစ်ခု ဖန်တီးပါ။
 
-![edit folder ထဲက not-found.tsx ဖိုင်](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fnot-found-file.png&w=3840&q=75)
+![edit folder ထဲက not-found.tsx ဖိုင်](/course-assets/nextjs-app-router/learn-dark-not-found-file.png)
 
 `not-found.tsx` ဖိုင်ထဲမှာ အောက်က code ကို ကူးထည့်လိုက်ပါ:
 
@@ -302,7 +302,7 @@ export default function NotFound() {
 
 route ကို refresh လုပ်လိုက်ပါ၊ အခုဆိုရင် အောက်ပါ UI ကို မြင်ရပါလိမ့်မယ်:
 
-![404 Not Found စာမျက်နှာ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2F404-not-found-page.png&w=1920&q=75)
+![404 Not Found စာမျက်နှာ](/course-assets/nextjs-app-router/learn-dark-404-not-found-page.png)
 
 ဒါက မှတ်သားထားသင့်တဲ့ အချက်တစ်ခုပါ၊ `notFound` က `error.tsx` ထက် ဦးစားပေး အလုပ်လုပ်မှာ ဖြစ်လို့ ပိုပြီး တိကျတဲ့ error တွေကို ကိုင်တွယ်ဖြေရှင်းချင်တဲ့အခါ အဲဒါကို ယူသုံးနိုင်ပါတယ်!
 

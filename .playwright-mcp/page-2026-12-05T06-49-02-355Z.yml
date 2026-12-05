@@ -1,0 +1,32 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: Drag to move the badge to another corner. To move it with a keyboard, open Preferences and choose Position.
+    - generic [ref=e7]:
+      - button "Open Next.js Dev Tools" [ref=e8]
+      - button "Open 2 issues" [ref=e13]:
+        - generic [ref=e14]:
+          - generic [aria-hidden] [ref=e15]: "1"
+          - generic [ref=e16]: "2"
+        - text: Issues
+      - button "Collapse badge" [ref=e17]
+  - banner [ref=e20]:
+    - generic [ref=e21]:
+      - link "Course Hub" [ref=e22] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e23]:
+        - button "Open command search" [ref=e24]:
+          - generic [ref=e25]: Search
+          - generic [ref=e26]: ⌘K
+        - button "Import progress JSON file" [ref=e27]
+        - button "Open settings menu" [ref=e28]
+  - main [ref=e29]:
+    - generic [ref=e30]:
+      - region [ref=e31]:
+        - heading "Unable to load course content" [level=4] [ref=e34]
+        - generic [ref=e35]: "Invalid chapter filename at content/courses/nextjs-app-router/15-Adding-Metadata.md: expected numeric prefix and kebab-case slug (e.g. 01-getting-started.md)."
+      - generic [ref=e36]:
+        - button "Try again" [ref=e37]
+        - link "Back to courses" [ref=e38] [cursor=pointer]:
+          - /url: /
+  - region "Notifications alt+T"
+  - alert [ref=e39]

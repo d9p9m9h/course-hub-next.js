@@ -29,7 +29,7 @@ dashboard page အများကြီးကြားမှာ မျှဝေ�
 
 Next.js က **folder** တွေကိုသုံးပြီး nested route တွေ ဖန်တီးတဲ့ file-system routing ကို အသုံးပြုပါတယ်။ folder တစ်ခုချင်းစီက **URL segment** တစ်ခုနဲ့ ချိတ်ဆက်နေတဲ့ **route segment** တစ်ခုကို ကိုယ်စားပြုပါတယ်။
 
-![folder တွေက URL segment တွေနဲ့ ဘယ်လို ချိတ်ဆက်သလဲ ပြသထားတဲ့ ပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Ffolders-to-url-segments.png&w=3840&q=75)
+![folder တွေက URL segment တွေနဲ့ ဘယ်လို ချိတ်ဆက်သလဲ ပြသထားတဲ့ ပုံ](/course-assets/nextjs-app-router/learn-dark-folders-to-url-segments.png)
 
 `layout.tsx` နဲ့ `page.tsx` ဖိုင်တွေကို သုံးပြီး route တစ်ခုချင်းစီအတွက် သီးခြား UI တွေ ဖန်တီးနိုင်ပါတယ်။
 
@@ -37,7 +37,7 @@ Next.js က **folder** တွေကိုသုံးပြီး nested route �
 
 nested route တစ်ခု ဖန်တီးဖို့အတွက် folder တွေကို တစ်ခုထဲတစ်ခု ထပ်ထည့်ပြီး အဲဒီအထဲမှာ `page.tsx` ဖိုင်တွေ ထည့်သွင်းနိုင်ပါတယ်။ ဥပမာ:
 
-![dashboard လို့ခေါ်တဲ့ folder တစ်ခု ထည့်လိုက်ရင် '/dashboard' route အသစ် ဘယ်လို ဖန်တီးသွားသလဲ ပြသထားတဲ့ ပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fdashboard-route.png&w=3840&q=75)
+![dashboard လို့ခေါ်တဲ့ folder တစ်ခု ထည့်လိုက်ရင် '/dashboard' route အသစ် ဘယ်လို ဖန်တီးသွားသလဲ ပြသထားတဲ့ ပုံ](/course-assets/nextjs-app-router/learn-dark-dashboard-route.png)
 
 `/app/dashboard/page.tsx` က `/dashboard` path နဲ့ သက်ဆိုင်ပါတယ်။ ဘယ်လို အလုပ်လုပ်သလဲဆိုတာ ကြည့်ဖို့ page ကို ဖန်တီးကြည့်ရအောင်ပါ!
 
@@ -113,7 +113,7 @@ Next.js မှာ မတူညီတဲ့ page တွေကို ဒီလိ�
 > [!tip]- အဖြေကြည့်ရန် (Solution)
 > အောက်ပါအတိုင်း folder ဖွဲ့စည်းပုံ ရှိနေသင့်ပါတယ်:
 >
-> ![login လို့ခေါ်တဲ့ folder တစ်ခု ထည့်လိုက်ရင် '/login' route အသစ် ဘယ်လို ဖန်တီးသွားသလဲ ပြသထားတဲ့ ပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Frouting-solution.png&w=3840&q=75)
+> ![login လို့ခေါ်တဲ့ folder တစ်ခု ထည့်လိုက်ရင် '/login' route အသစ် ဘယ်လို ဖန်တီးသွားသလဲ ပြသထားတဲ့ ပုံ](/course-assets/nextjs-app-router/learn-dark-routing-solution.png)
 > <!-- NOTE: မူရင်း IMG_3 alt text မှာ customers/invoices အစား login လို့ ရေးထားတာ ဖြစ်ပါတယ်။ -->
 >
 > Customers Page:
@@ -182,15 +182,15 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
 `<Layout />` component က `children` prop တစ်ခုကို လက်ခံရရှိပါတယ်။ ဒီ child က page တစ်ခု ဒါမှမဟုတ် တခြား layout တစ်ခု ဖြစ်နိုင်ပါတယ်။ အခုအခြေအနေမှာတော့ `/dashboard` ထဲက page တွေဟာ အောက်ပါအတိုင်း `<Layout />` ထဲမှာ အလိုအလျောက် nested ဖြစ်သွားပါလိမ့်မယ်:
 
-![dashboard layout က dashboard page တွေကို children အဖြစ် ထပ်ထည့် (nesting) ထားတဲ့ folder ဖွဲ့စည်းပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fshared-layout.png&w=3840&q=75)
+![dashboard layout က dashboard page တွေကို children အဖြစ် ထပ်ထည့် (nesting) ထားတဲ့ folder ဖွဲ့စည်းပုံ](/course-assets/nextjs-app-router/learn-dark-shared-layout.png)
 
 ပြောင်းလဲထားတာတွေကို save လုပ်ပြီး localhost ကို စစ်ဆေးကြည့်ခြင်းဖြင့် အားလုံး မှန်မှန်ကန်ကန် အလုပ်လုပ်ကြောင်း စစ်ဆေးပါ။ အောက်ပါအတိုင်း မြင်ရပါလိမ့်မယ်:
 
-![sidenav နဲ့ main content ဧရိယာ ပါဝင်တဲ့ Dashboard page](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fshared-layout-page.png&w=1920&q=75)
+![sidenav နဲ့ main content ဧရိယာ ပါဝင်တဲ့ Dashboard page](/course-assets/nextjs-app-router/learn-dark-shared-layout-page.png)
 
 Next.js မှာ layout တွေ သုံးခြင်းရဲ့ အားသာချက်တစ်ခုကတော့ navigation လုပ်တဲ့အခါ page component တွေပဲ update ဖြစ်ပြီး layout ကတော့ re-render မလုပ်တာ ဖြစ်ပါတယ်။ ဒါကို [partial rendering](https://nextjs.org/docs/app/building-your-application/routing/linking-and-navigating#4-partial-rendering) လို့ ခေါ်ပြီး page တွေကြား ကူးပြောင်းတဲ့အခါ layout ထဲက client-side React state ကို ထိန်းသိမ်းထားပေးပါတယ်။
 
-![dashboard layout က dashboard page တွေကို ထပ်ထည့်ထားပေမဲ့ navigation လုပ်တဲ့အခါ page UI တွေသာ လဲလှယ်သွားပုံကို ပြသထားတဲ့ folder ဖွဲ့စည်းပုံ](https://nextjs.org/_next/image?url=https%3A%2F%2Fh8DxKfmAPhn8O0p3.public.blob.vercel-storage.com%2Flearn%2Fdark%2Fpartial-rendering-dashboard.png&w=3840&q=75)
+![dashboard layout က dashboard page တွေကို ထပ်ထည့်ထားပေမဲ့ navigation လုပ်တဲ့အခါ page UI တွေသာ လဲလှယ်သွားပုံကို ပြသထားတဲ့ folder ဖွဲ့စည်းပုံ](/course-assets/nextjs-app-router/learn-dark-partial-rendering-dashboard.png)
 
 > [!teaching] 📘 dashboard layout ဖန်တီးခြင်း
 > **အဓိကအချက်:** Next.js မှာ page အများကြီးကြားမှာ တူညီတဲ့ UI (ဥပမာ navigation) ကို မျှဝေသုံးစွဲဖို့ `layout.tsx` ဆိုတဲ့ အထူးဖိုင်ကို အသုံးပြုပါတယ်။ `/app/dashboard/layout.tsx` ကို ဖန်တီးလိုက်တဲ့အခါ `/dashboard` အောက်မှာ ရှိသမျှ page တွေအားလုံးဟာ အဲဒီ `<Layout />` ရဲ့ `children` prop ထဲမှာ အလိုအလျောက် nested ဖြစ်သွားပြီး၊ page တွေကြား navigation လုပ်ချိန်မှာတော့ layout က re-render မလုပ်ဘဲ page component တွေသာ update ဖြစ်တဲ့ partial rendering ကို ရရှိပါတယ်။

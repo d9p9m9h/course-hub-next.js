@@ -11,6 +11,8 @@ objectives:
 
 [မူရင်း Next.js Learn အခန်း 14](https://nextjs.org/learn/dashboard-app/adding-authentication)
 
+# Authentication ထည့်သွင်းခြင်း (Adding Authentication)
+
 ပြီးခဲ့တဲ့ အခန်းမှာတော့ form validation ထည့်သွင်းတာနဲ့ အသုံးပြုရလွယ်ကူမှု (accessibility) ကို မြှင့်တင်တာတွေ လုပ်ပြီး ငွေတောင်းခံလွှာ (invoice) route တွေ တည်ဆောက်တာကို အပြီးသတ်ခဲ့ပါပြီ။ ဒီအခန်းမှာတော့ dashboard ထဲကို authentication ထည့်သွင်းသွားမှာ ဖြစ်ပါတယ်။
 
 ဒီအခန်းမှာ...
@@ -19,13 +21,11 @@ objectives:
 
 authentication ဆိုတာ ဘာလဲ။
 
-![](https://nextjs.org/_next/static/immutable/media/logo-next-dark.1oybuvpermeie.svg)
 
 NextAuth.js ကို သုံးပြီး ကိုယ့် app ထဲ authentication ထည့်သွင်းနည်း။
 
 Proxy ကို သုံးပြီး user တွေကို redirect လုပ်ကာ ကိုယ့် route တွေကို ကာကွယ်နည်း။
 
-![](https://nextjs.org/_next/static/immutable/media/logo-react-dark.1kumm5o_446uk.svg)
 
 pending state တွေနဲ့ form errors တွေကို ကိုင်တွယ်ဖို့ React ရဲ့ `useActionState` ကို အသုံးပြုနည်း။
 
